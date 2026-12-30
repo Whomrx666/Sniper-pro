@@ -13,8 +13,8 @@ Sniper Pro is a powerful, all-in-one reconnaissance and vulnerability assessment
 ```bash
 $ pkg update -y && pkg upgrade -y
 $ pkg install git python -y
-$ git clone https://github.com/Whomrx666/sniper-pro.git
-$ cd sniper-pro
+$ git clone https://github.com/Whomrx666/Sniper-pro.git
+$ cd Sniper-pro
 $ python3 install.py
 
 ```
